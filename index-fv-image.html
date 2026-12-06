@@ -361,6 +361,13 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator{position:absolu
 .fv-picture{display:block;margin-top:64px}
 .fv-picture img{width:100%;height:auto;display:block}
 .fv-below{background:linear-gradient(rgba(255,255,255,.90),rgba(255,255,255,.92)),url(img/bg-texture-02.jpg) center/cover no-repeat;padding:clamp(32px,5vw,56px) 0 clamp(40px,6vw,64px);text-align:center}
+.action-panel{margin-top:clamp(32px,5vw,48px);padding:clamp(48px,9vw,80px) clamp(20px,5vw,40px);background:linear-gradient(180deg,rgba(22,15,8,.30) 0%,rgba(18,12,6,.68) 55%,rgba(14,9,5,.88) 100%),url(img/hero-twilight.jpg) center/cover no-repeat;text-align:center;display:flex;flex-direction:column;align-items:center;gap:22px}
+.action-panel-tagline{font-family:var(--font-heading);font-size:clamp(1.375rem,3.2vw,1.875rem);font-weight:700;color:#F7F3EA;letter-spacing:.08em;text-shadow:0 2px 12px rgba(0,0,0,.45)}
+.action-panel-buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;width:100%;max-width:560px}
+.action-panel-buttons .cta-btn{flex:0 1 auto;white-space:nowrap}
+.action-panel-note{font-size:.875rem;color:rgba(247,243,234,.85);letter-spacing:.04em}
+.cta-btn--outline{background:none;border:2px solid #F7F3EA;color:#F7F3EA;text-shadow:none;box-shadow:none}
+.cta-btn--outline:hover{background:rgba(247,243,234,.14);transform:translateY(-2px);box-shadow:none}
 .hero-img .hero-body{font-size:clamp(.9375rem,1.5vw,1.0625rem);line-height:2;letter-spacing:.02em;color:var(--text-body);max-width:640px;margin:0 auto clamp(28px,4vw,36px);font-weight:500;text-shadow:none}
 .hero-img .hero-specs{display:flex;justify-content:center;gap:clamp(24px,5vw,56px);margin-bottom:clamp(28px,4vw,36px)}
 .hero-img .hero-spec-value{color:var(--accent-primary)}
@@ -453,7 +460,14 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator{position:absolu
     <div class="container">
       <p class="hero-body"><span style="color:#9C7A3C;font-weight:700">横浜市青葉区・美しが丘</span>に誕生した、<br>German Design Award 2027受賞の邸宅。<br class="sp-br-385">上質な暮らしがここに。</p><p style="font-family:var(--font-heading);font-size:clamp(1.375rem,3vw,1.75rem);font-weight:700;letter-spacing:.04em;color:#2E1F13;margin:4px 0 28px">価格 <span style="color:#9C7A3C">2億4,800万円</span><span style="font-size:.6em;font-weight:500;margin-left:8px">（税込）</span></p>
       <div class="german-award"><picture><source media="(max-width:768px)" srcset="img/german-award-sp.png" width="864" height="656"><img src="img/german-award-pc.png" alt="German Design Award 受賞" width="1390" height="338" loading="lazy" decoding="async"></picture></div>
-      <div class="cta-btn-wrap" style="margin-top:clamp(40px,6vw,56px)"><div class="cta-microcopy">※内覧・ご相談すべて無料です</div><a href="#form" class="cta-btn cta-btn--large"><span class="cta-btn-main">この物件の内覧を予約する</span></a></div>
+    </div>
+    <div class="action-panel">
+      <p class="action-panel-tagline">静かな宵空と、灯る家。</p>
+      <div class="action-panel-buttons">
+        <a href="#form" class="cta-btn cta-btn--large"><span class="cta-btn-main">この物件の内覧を予約する</span></a>
+        <a href="#" class="cta-btn cta-btn--large cta-btn--outline"><span class="cta-btn-main">物件資料を請求する</span></a>
+      </div>
+      <p class="action-panel-note">※内覧・ご相談・資料請求はすべて無料です</p>
     </div>
     <div class="container">
       <div class="quick-plans-inline"><div class="quick-plans-grid"><div class="quick-plan-item" data-lightbox-img="parts/1F.jpg"><img src="parts/1F.jpg" alt="1F間取り" width="1395" height="1316" loading="lazy" decoding="async"><span>1F</span></div><div class="quick-plan-item" data-lightbox-img="parts/2F.jpg"><img src="parts/2F.jpg" alt="2F間取り" width="1395" height="1317" loading="lazy" decoding="async"><span>2F</span></div><div class="quick-plan-item" data-lightbox-img="parts/RoofBalcony.jpg"><img src="parts/RoofBalcony.jpg" alt="Roof Balcony間取り" width="1395" height="1317" loading="lazy" decoding="async"><span>Roof Balcony</span></div></div></div>
