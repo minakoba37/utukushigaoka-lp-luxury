@@ -277,6 +277,7 @@ small{font-size:13.5px}.step-card small{color:var(--text-muted)}.step-img{width:
 input[type="date"].form-input{cursor:pointer;position:relative}
 input[type="date"].form-input::-webkit-calendar-picker-indicator{position:absolute;top:0;left:0;right:0;bottom:0;width:auto;height:auto;color:transparent;background:transparent;cursor:pointer}
 .form-divider{border:none;border-top:1px solid var(--border-light);margin:8px 0 28px}
+.form-mode-tabs{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:0 0 28px}.form-mode-tab{font-family:var(--font-heading);font-size:.9375rem;font-weight:700;letter-spacing:.06em;padding:14px 8px;min-height:48px;background:var(--bg-page);color:var(--text-muted);border:1px solid var(--border-default);cursor:pointer;transition:background .25s,color .25s,border-color .25s}.form-mode-tab:first-child{border-radius:var(--radius-sm) 0 0 var(--radius-sm)}.form-mode-tab:last-child{border-radius:0 var(--radius-sm) var(--radius-sm) 0;border-left:none}.form-mode-tab.is-active{background:var(--accent-primary);color:#fff;border-color:var(--accent-primary)}.form-mode-tab:hover:not(.is-active){background:var(--border-light)}
 .form-notice{background:rgba(156,122,60,.05);border:1px solid rgba(156,122,60,.22);border-radius:var(--radius-sm);padding:16px 20px;margin-bottom:28px}
 .form-notice p{font-size:.875rem;color:var(--text-muted);line-height:2;margin:0}
 .form-notice a{color:var(--accent-primary);text-decoration:underline;font-weight:700}
@@ -471,7 +472,7 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
     <div class="action-panel">
       <div class="action-panel-buttons">
         <a href="#form" class="cta-btn cta-btn--large"><span class="cta-btn-main">この物件の内覧を予約する</span></a>
-        <a href="#" class="cta-btn cta-btn--large cta-btn--outline"><span class="cta-btn-main">物件資料を請求する</span></a>
+        <a href="#form" class="cta-btn cta-btn--large cta-btn--outline" data-mode="brochure"><span class="cta-btn-main">物件資料を請求する</span></a>
       </div>
       <p class="action-panel-note">※内覧・ご相談・資料請求はすべて無料です</p>
     </div>
@@ -507,12 +508,12 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
     <p class="renovation-closing" style="text-align:center">受賞した空間を、実際にご体感ください。</p>
   </div>
 </section>
-<section class="reasons" id="reasons"><div class="container"><div class="reasons-header"><div class="section-label">Room for Life</div><h2 class="section-title">空間と時間に<br>ゆとりが生まれる</h2></div><div class="reason-item fade-in"><div class="reason-content"><div class="rf-slider" data-rf-slider><div class="rf-slider-track"><img src="img/31.jpg" alt="39.5帖のワンフロアLDK1" class="rf-slide" width="1200" height="800" loading="lazy" decoding="async"><img src="img/32.jpg" alt="39.5帖のワンフロアLDK2" class="rf-slide" width="1200" height="900" loading="lazy" decoding="async"><img src="img/33.jpg" alt="39.5帖のワンフロアLDK3" class="rf-slide" width="1200" height="800" loading="lazy" decoding="async"></div><button class="rf-slider-arrow rf-slider-prev" aria-label="前の写真へ">&lsaquo;</button><button class="rf-slider-arrow rf-slider-next" aria-label="次の写真へ">&rsaquo;</button></div><h3 style="margin-top:20px">39.5帖 天井高2,700mmの<br class="sp-br-385">ワンフロアLDK</h3><p>イタリア製キッチン「Valcucine（バルクッチーネ）」を採用したスタイリッシュなキッチンを備えた、39.5帖がひとつながりのワンフロアLDK。天井高2,700mm、吹抜けと大開口窓。暮らし方に合わせて自由に配置やコーディネートを楽しめる広さです。</p></div></div><div class="reason-item fade-in"><div class="reason-content"><div class="rf-slider" data-rf-slider><div class="rf-slider-track"><img src="img/24.jpg" alt="33.88帖のルーフバルコニーの使い方1" class="rf-slide" width="1200" height="782" loading="lazy" decoding="async"><img src="img/21.jpg" alt="33.88帖のルーフバルコニーの使い方2" class="rf-slide" width="1200" height="783" loading="lazy" decoding="async"><img src="img/22.jpg" alt="33.88帖のルーフバルコニーの使い方3" class="rf-slide" width="1200" height="783" loading="lazy" decoding="async"><img src="img/25.jpg" alt="33.88帖のルーフバルコニーの使い方4" class="rf-slide" width="1200" height="782" loading="lazy" decoding="async"><img src="img/23.jpg" alt="33.88帖のルーフバルコニーの使い方5" class="rf-slide" width="1200" height="783" loading="lazy" decoding="async"><img src="img/20.jpg" alt="33.88帖のルーフバルコニーの使い方6" class="rf-slide" width="1200" height="783" loading="lazy" decoding="async"></div><button class="rf-slider-arrow rf-slider-prev" aria-label="前の写真へ">&lsaquo;</button><button class="rf-slider-arrow rf-slider-next" aria-label="次の写真へ">&rsaquo;</button></div><h3 style="margin-top:20px">好きなこと・やりたいことは、<br class="sp-br">とことん楽しむ。<br>使い道広がる<br class="sp-br">33.88帖のルーフバルコニー</h3><p>33.88帖という広い屋外空間。<br class="pc-br">ソファセットと6人掛けのテーブルを並べても、まだまだ置けます。屋外用の水栓も完備。<br class="pc-br">さぁ、あなたなら何を置いてみたいですか？</p></div></div></div></section><section class="lifestyle-match" id="lifestyle-match"><div class="container"><div class="reasons-header"><div class="section-label">For You</div><h2 class="section-title">こんな暮らしをしたい方へ</h2></div><div class="lifestyle-match-grid"><div class="lifestyle-match-item">家族や友人が集まる大きなLDKが欲しい</div><div class="lifestyle-match-item">大人も子どもも、それぞれの居場所が欲しい</div><div class="lifestyle-match-item">洗濯・収納をもっとラクにしたい</div><div class="lifestyle-match-item">家でBBQやライフイベントを楽しみたい</div><div class="lifestyle-match-item">人目を気にせず室内も野外も満喫したい</div></div></div></section><section class="openhouse-bar"><div class="container"><p style="color:var(--accent-warm);font-weight:700;font-size:1.0625rem;margin-bottom:24px">横浜市青葉区美しが丘4丁目・「たまプラーザ」駅徒歩14分<br>German Design Award 2027受賞の邸宅です。</p><div class="openhouse-meta"><div class="openhouse-meta-item"><svg class="openhouse-meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>火曜・水曜を除く全ての曜日</div><div class="openhouse-meta-item"><svg class="openhouse-meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>10:00 〜 18:00</div><div class="openhouse-meta-item" style="align-items:flex-start"><svg class="openhouse-meta-icon" style="margin-top:8px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span style="display:flex;flex-direction:column;gap:0px;align-items:flex-start"><span>横浜市青葉区美しが丘4丁目32番</span><span style="font-size:calc(1.125rem - 2px)">東急バス「平川」バス停 徒歩4分</span><span style="font-size:calc(1.125rem - 2px)">東急田園都市線「たまプラーザ」駅 徒歩14分</span></span></div></div><div class="cta-btn-wrap" style="margin-top:28px"><div class="cta-microcopy">※内覧・ご相談はすべて無料です。ご成約済みの場合はご容赦ください。<br>※強引な営業は一切ございませんのでご安心ください。</div><div class="cta-pair"><a href="#form" class="cta-btn cta-btn--large"><span class="cta-btn-main">この物件の内覧を予約する</span></a><a href="#" class="cta-btn cta-btn--large cta-btn--outline-light"><span class="cta-btn-main">物件資料を請求する</span></a></div></div></div></section>
+<section class="reasons" id="reasons"><div class="container"><div class="reasons-header"><div class="section-label">Room for Life</div><h2 class="section-title">空間と時間に<br>ゆとりが生まれる</h2></div><div class="reason-item fade-in"><div class="reason-content"><div class="rf-slider" data-rf-slider><div class="rf-slider-track"><img src="img/31.jpg" alt="39.5帖のワンフロアLDK1" class="rf-slide" width="1200" height="800" loading="lazy" decoding="async"><img src="img/32.jpg" alt="39.5帖のワンフロアLDK2" class="rf-slide" width="1200" height="900" loading="lazy" decoding="async"><img src="img/33.jpg" alt="39.5帖のワンフロアLDK3" class="rf-slide" width="1200" height="800" loading="lazy" decoding="async"></div><button class="rf-slider-arrow rf-slider-prev" aria-label="前の写真へ">&lsaquo;</button><button class="rf-slider-arrow rf-slider-next" aria-label="次の写真へ">&rsaquo;</button></div><h3 style="margin-top:20px">39.5帖 天井高2,700mmの<br class="sp-br-385">ワンフロアLDK</h3><p>イタリア製キッチン「Valcucine（バルクッチーネ）」を採用したスタイリッシュなキッチンを備えた、39.5帖がひとつながりのワンフロアLDK。天井高2,700mm、吹抜けと大開口窓。暮らし方に合わせて自由に配置やコーディネートを楽しめる広さです。</p></div></div><div class="reason-item fade-in"><div class="reason-content"><div class="rf-slider" data-rf-slider><div class="rf-slider-track"><img src="img/24.jpg" alt="33.88帖のルーフバルコニーの使い方1" class="rf-slide" width="1200" height="782" loading="lazy" decoding="async"><img src="img/21.jpg" alt="33.88帖のルーフバルコニーの使い方2" class="rf-slide" width="1200" height="783" loading="lazy" decoding="async"><img src="img/22.jpg" alt="33.88帖のルーフバルコニーの使い方3" class="rf-slide" width="1200" height="783" loading="lazy" decoding="async"><img src="img/25.jpg" alt="33.88帖のルーフバルコニーの使い方4" class="rf-slide" width="1200" height="782" loading="lazy" decoding="async"><img src="img/23.jpg" alt="33.88帖のルーフバルコニーの使い方5" class="rf-slide" width="1200" height="783" loading="lazy" decoding="async"><img src="img/20.jpg" alt="33.88帖のルーフバルコニーの使い方6" class="rf-slide" width="1200" height="783" loading="lazy" decoding="async"></div><button class="rf-slider-arrow rf-slider-prev" aria-label="前の写真へ">&lsaquo;</button><button class="rf-slider-arrow rf-slider-next" aria-label="次の写真へ">&rsaquo;</button></div><h3 style="margin-top:20px">好きなこと・やりたいことは、<br class="sp-br">とことん楽しむ。<br>使い道広がる<br class="sp-br">33.88帖のルーフバルコニー</h3><p>33.88帖という広い屋外空間。<br class="pc-br">ソファセットと6人掛けのテーブルを並べても、まだまだ置けます。屋外用の水栓も完備。<br class="pc-br">さぁ、あなたなら何を置いてみたいですか？</p></div></div></div></section><section class="lifestyle-match" id="lifestyle-match"><div class="container"><div class="reasons-header"><div class="section-label">For You</div><h2 class="section-title">こんな暮らしをしたい方へ</h2></div><div class="lifestyle-match-grid"><div class="lifestyle-match-item">家族や友人が集まる大きなLDKが欲しい</div><div class="lifestyle-match-item">大人も子どもも、それぞれの居場所が欲しい</div><div class="lifestyle-match-item">洗濯・収納をもっとラクにしたい</div><div class="lifestyle-match-item">家でBBQやライフイベントを楽しみたい</div><div class="lifestyle-match-item">人目を気にせず室内も野外も満喫したい</div></div></div></section><section class="openhouse-bar"><div class="container"><p style="color:var(--accent-warm);font-weight:700;font-size:1.0625rem;margin-bottom:24px">横浜市青葉区美しが丘4丁目・「たまプラーザ」駅徒歩14分<br>German Design Award 2027受賞の邸宅です。</p><div class="openhouse-meta"><div class="openhouse-meta-item"><svg class="openhouse-meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>火曜・水曜を除く全ての曜日</div><div class="openhouse-meta-item"><svg class="openhouse-meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>10:00 〜 18:00</div><div class="openhouse-meta-item" style="align-items:flex-start"><svg class="openhouse-meta-icon" style="margin-top:8px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span style="display:flex;flex-direction:column;gap:0px;align-items:flex-start"><span>横浜市青葉区美しが丘4丁目32番</span><span style="font-size:calc(1.125rem - 2px)">東急バス「平川」バス停 徒歩4分</span><span style="font-size:calc(1.125rem - 2px)">東急田園都市線「たまプラーザ」駅 徒歩14分</span></span></div></div><div class="cta-btn-wrap" style="margin-top:28px"><div class="cta-microcopy">※内覧・ご相談はすべて無料です。ご成約済みの場合はご容赦ください。<br>※強引な営業は一切ございませんのでご安心ください。</div><div class="cta-pair"><a href="#form" class="cta-btn cta-btn--large"><span class="cta-btn-main">この物件の内覧を予約する</span></a><a href="#form" class="cta-btn cta-btn--large cta-btn--outline-light" data-mode="brochure"><span class="cta-btn-main">物件資料を請求する</span></a></div></div></div></section>
 
 <section class="pickup" id="pickup"><div class="container"><div class="reasons-header"><div class="section-label">Pick Up</div><h2 class="section-title">写真でめぐる<br>外観・室内・屋上</h2><p class="section-subtitle">外観から1階、2階のLDK、屋上テラスまで。<br>造作鉄骨螺旋階段と吹き抜けがもたらす光の演出など、<br>完成した家の雰囲気を写真でご覧いただけます。</p></div><div class="rf-slider" data-rf-slider><div class="rf-slider-track"><div class="pickup-slide"><img src="img/pickup-1.jpg" alt="外観。グレーのタイルと白いガルバリウムを組み合わせた外観" width="1200" height="800" loading="lazy" decoding="async"><span class="pickup-caption">外観<small class="pickup-caption-note">（外構は工事中です）</small></span></div><div class="pickup-slide"><img src="img/pickup-2.jpg" alt="1F 玄関ホールと螺旋階段" width="1200" height="800" loading="lazy" decoding="async"><span class="pickup-caption">玄関</span></div><div class="pickup-slide"><img src="img/pickup-3.jpg" alt="2F 大空間のLDK" width="1200" height="800" loading="lazy" decoding="async"><span class="pickup-caption">リビング</span></div><div class="pickup-slide"><img src="img/pickup-4.jpg" alt="2F LDKのキッチンと螺旋階段" width="1200" height="800" loading="lazy" decoding="async"><span class="pickup-caption">キッチンから見たリビング</span></div><div class="pickup-slide"><img src="img/pickup-5.jpg" alt="屋上のルーフバルコニー" width="1200" height="800" loading="lazy" decoding="async"><span class="pickup-caption">ルーフバルコニー</span></div></div><button class="rf-slider-arrow rf-slider-prev" aria-label="前の写真へ">&lsaquo;</button><button class="rf-slider-arrow rf-slider-next" aria-label="次の写真へ">&rsaquo;</button></div></div></section><section class="features" id="features"><div class="container"><div style="text-align:center;margin-bottom:clamp(40px,6vw,64px)"><div class="section-label">Planning</div><h2 class="section-title">ゆとりを生み出す<br><span style="font-weight:700;color:#9C7A3C">広々空間</span>のひみつ</h2><p class="section-subtitle" style="margin:0 auto">寝る・洗う・しまうを1階にまとめ、2階はまるごと「暮らす」ためのワンフロアに。そこへ全館空調を重ね、1階から2階、廊下や洗面室までを同じ温度で結びました。</p><div class="planning-stats"><div class="feature-stat"><div class="feature-stat-label">敷地面積</div><div class="feature-stat-value">230.18<span style="font-size:.5em">㎡</span></div></div><div class="feature-stat"><div class="feature-stat-label">延床面積</div><div class="feature-stat-value">183.74<span style="font-size:.5em">㎡</span></div><div class="feature-stat-note" style="color:#8A8370">55.58坪</div></div><div class="feature-stat"><div class="feature-stat-label">収納の数</div><div class="feature-stat-value">7<span style="font-size:.5em">カ所</span></div></div><div class="feature-stat"><div class="feature-stat-label">収納合計面積</div><div class="feature-stat-value">約27<span style="font-size:.5em">㎡</span></div><div class="feature-stat-note" style="color:#8A8370">約16帖ぶん</div></div><div class="feature-stat"><div class="feature-stat-label">Z空調（第一種換気）</div><div class="feature-stat-value">全館<span style="font-size:.5em">空調</span></div></div><div class="feature-stat"><div class="feature-stat-label">LDK天井高</div><div class="feature-stat-value">2,700<span style="font-size:.5em">mm</span></div></div></div></div><div class="feature-block fade-in"><div class="feature-visual"><div class="syunou-photo-wrap"><div class="feature-img-placeholder feature-img-tap" data-lightbox-img="img/2.jpg"><img src="img/2.jpg" alt="7カ所・合計約27㎡の収納" style="width:100%;height:100%;object-fit:cover" width="1600" height="1227" loading="lazy" decoding="async"></div><img src="img/syunou-icon.png" alt="収納アイコン" class="syunou-icon" width="400" height="400" loading="lazy" decoding="async"></div></div><div class="feature-content"><h3>収納と家事動線</h3><p>部屋が片付く<span style="color:#9C7A3C;font-weight:700">「16帖分の収納」</span>を使う場所のすぐ近くに配置。1階は洗濯脱衣所からの<span style="color:#9C7A3C;font-weight:700">「洗う・干す・しまう」もスムーズな設計</span>です。</p></div><div class="storage-tour"><p class="storage-tour-label">＼2Fにも収納はたっぷり　ルームツアーでチェック／</p><div class="tour-slider" data-rf-slider><div class="rf-slider-track"><img src="img/storage-tour-1.jpg" alt="パントリー＆大収納" class="rf-slide" width="976" height="658" loading="lazy" decoding="async"><img src="img/storage-tour-2.jpg" alt="キッチンにもしっかり収納" class="rf-slide" width="977" height="658" loading="lazy" decoding="async"><img src="img/storage-tour-3.jpg" alt="収納家具要らずの造作棚付き" class="rf-slide" width="977" height="658" loading="lazy" decoding="async"><img src="img/storage-tour-4.jpg" alt="しまいたい時にしまえる収納付き" class="rf-slide" width="976" height="658" loading="lazy" decoding="async"></div><button class="rf-slider-arrow rf-slider-prev" aria-label="前の写真へ">&lsaquo;</button><button class="rf-slider-arrow rf-slider-next" aria-label="次の写真へ">&rsaquo;</button></div></div></div><div class="feature-block fade-in"><div class="feature-visual"><div class="feature-img-placeholder"><img src="img/sentaku.jpg" alt="室内干しPanasonicほし姫サマとガス衣類乾燥機乾太くん" style="width:100%;height:100%;object-fit:cover" width="1600" height="1227" loading="lazy" decoding="async"></div></div><div class="feature-content"><h3>天気を気にせずお洗濯</h3><p>室内干しのPanasonic<span style="color:#9C7A3C;font-weight:700">「ほし姫サマ」</span>とガス衣類乾燥機<span style="color:#9C7A3C;font-weight:700">「乾太くん」</span>で、雨の日でも洗濯ストレスゼロに。</p></div></div><div class="feature-block fade-in"><div class="feature-visual"><div class="zkucho-photo-wrap"><div class="feature-img-placeholder"><img src="img/4.jpg" alt="壁にエアコンが出ない全館空調Z空調のLDK" style="width:100%;height:100%;object-fit:cover" width="1600" height="1227" loading="lazy" decoding="async"></div><img src="img/zkucho-icon.png" alt="全館空調Z空調アイコン" class="zkucho-icon" width="400" height="400" loading="lazy" decoding="async"></div></div><div class="feature-content"><h3>全館空調「Z空調」</h3><p>家中どこにいても快適。温度差のない全館空調「Z空調」。廊下・洗面室・トイレまで<span style="color:#9C7A3C;font-weight:700">まるごと快適な温度・湿度</span>に保ちます。</p></div></div><div class="feature-block fade-in"><div class="feature-visual"><div class="taishin-photo-wrap"><div class="feature-img-placeholder"><img src="img/19.jpg" alt="耐震等級3と制震ダンパーミューダムで広さと耐震を両立" style="width:100%;height:100%;object-fit:cover" width="1600" height="1227" loading="lazy" decoding="async"></div><img src="img/taishin-icon.png" alt="広いのに安心・安全で嬉しい" class="taishin-icon" width="400" height="401" loading="lazy" decoding="async"></div></div><div class="feature-content"><h3>設計の工夫で、<br>広さと耐震を両立しました。</h3><p><span style="color:#9C7A3C;font-weight:700">耐震等級3</span>の住宅に<span style="color:#9C7A3C;font-weight:700">制震ダンパー「ミューダム&reg;」</span>を組み合わせることで、<span style="color:#9C7A3C;font-weight:700">地震の揺れ幅を最大80〜85%低減</span>し、繰り返しの地震から建物を守ることができます。広い空間とともに、安心も叶えます。</p></div></div></div></section>
 
 
-<section class="experience" id="experience"><div class="container"><div style="text-align:center"><div class="section-label">＼この邸宅だけの特別な体験／</div><h2 class="section-title"><span style="color:#6E4F22">屋上×全館空調</span>で味わう<br>ふたつの極上ゆとり体験</h2><p class="experience-note">※体験は任意です</p></div><div class="experience-grid"><div class="experience-card fade-in"><div class="experience-img taikan-imgs"><img src="img/taiken-roof.jpg" alt="屋上スカイテラス体験" class="taikan-photo" width="1200" height="800" loading="lazy" decoding="async"><img src="img/taikan-okujyo-icon.png" alt="実際にお掛けいただけるチェアーをご用意" class="taikan-badge" width="560" height="114" loading="lazy" decoding="async"></div><h3><span style="font-size:.7em;font-weight:600">-贅沢な開放感-</span><br>澄みきった冬空を独占する<br><span style="color:#6E4F22;font-size:1.35em">屋上スカイテラス体験</span></h3><p>螺旋階段を上がった先に広がる33.88帖の屋上テラス。実際にテーブルと椅子をご用意していますので、人目を気にせずにくつろぐ開放的な時間を。</p><p class="timeline-note" style="font-size:.6875rem">※写真はイメージです。ご来場の時間・天候によって見える景色が様々です。</p></div><div class="experience-card fade-in"><div class="experience-img taikan-imgs"><img src="img/taiken-zkucho.jpg" alt="全館空調Z空調のLDK" class="taikan-photo" width="1200" height="800" loading="lazy" decoding="async"><img src="img/taikan-z-icon.png" alt="快適ストレスゼロ体験" class="taikan-badge" width="560" height="115" loading="lazy" decoding="async"></div><h3><span style="font-size:.7em;font-weight:600">-寒暖差・湿気・花粉も気にしない家じゅうサラっと-</span><br>家族の居場所が広がる<br><span style="color:#6E4F22;font-size:1.35em">全館空調クリーン空気体験</span></h3><p>部屋ごとの温度差や季節の湿度差による、ヒヤっ、モヤっといった不快感をゼロにする全館空調「Z空調」。家じゅうを結ぶ途切れない心地よさを現地で。</p></div></div><div class="wstep-cta fade-in"><p class="wstep-cta-lead">写真では伝わらない「広さ」と「心地よさ」を実際の家で体感してみませんか？</p><div class="cta-btn-wrap"><div class="cta-pair"><a href="#form" class="cta-btn cta-btn--large"><span class="cta-btn-main">この物件の内覧を予約する</span></a><a href="#" class="cta-btn cta-btn--large cta-btn--outline"><span class="cta-btn-main">物件資料を請求する</span></a></div><div class="cta-microcopy">※内覧・ご相談すべて無料です</div></div></div></div></section><section class="dream-day" id="lifestyle"><div class="container"><div class="dream-header"><h2 class="section-title">好きな場所で<br>好きなことをして過ごす</h2></div><div class="timeline"><div class="timeline-bg-line"></div><div class="timeline-track"></div><div class="timeline-item fade-in"><div class="timeline-node"><div class="timeline-circle"></div></div><div class="timeline-body"><div class="timeline-time">07:30<span class="timeline-loc">1階：個室</span></div><div class="timeline-card"><h4>朝の光が差し込む個室で、思い思いの朝を迎える</h4><p>それぞれの部屋で心地よく目覚める静かな午前中。洗面からクローゼットへのスムーズな動線で、朝の支度も穏やかに進みます。</p><img src="img/13.jpg" alt="朝の光が差し込む個室でのひととき" width="1200" height="800" loading="lazy" decoding="async"></div></div></div><div class="timeline-item fade-in"><div class="timeline-node"><div class="timeline-circle"></div></div><div class="timeline-body"><div class="timeline-time">09:00<span class="timeline-loc">2階：LDK</span></div><div class="timeline-card"><h4>39.5帖の大空間に集まり、笑顔が広がるホリデーブランチ</h4><p>天井高2,700mmの開放的なLDKに家族が集う時間。広々としたキッチンで親子で手作りパンにチャレンジ。ゆっくりとブランチを囲み、今日の予定を語り合います。</p><img src="img/8.jpg" alt="39.5帖のLDKに家族が集うブランチタイム" width="1200" height="800" loading="lazy" decoding="async"></div></div></div><div class="timeline-item fade-in"><div class="timeline-node"><div class="timeline-circle"></div></div><div class="timeline-body"><div class="timeline-time">15:00<span class="timeline-loc">家事＆お出かけ</span></div><div class="timeline-card"><h4>家事をパパッと短縮して、午後は家族でお気に入りの場所へ</h4><p>「洗う・干す・しまう」が1階で完結するから、面倒な洗濯物運びもゼロ。浮いた時間で、心にゆとりを持って休日のお買い物へ。</p><img src="img/15.jpg" alt="散歩に出かける前、玄関ホールで愛犬を囲む家族" width="1200" height="799" loading="lazy" decoding="async"></div></div></div><div class="timeline-item fade-in"><div class="timeline-node"><div class="timeline-circle"></div></div><div class="timeline-body"><div class="timeline-time">19:00<span class="timeline-loc">屋上：スカイテラス</span></div><div class="timeline-card"><h4>秋風を感じながら、屋上テラスで贅沢なプライベートシアター</h4><p>33.88帖の広大なテラスで夜空の下の映画鑑賞。人目を気にせず、心地よい秋風と星空に包まれる特別な夜のひとときです。</p><img src="img/14.jpg" alt="屋上テラスで過ごす特別な夜のひととき" width="1200" height="800" loading="lazy" decoding="async"></div></div></div><div class="timeline-item fade-in"><div class="timeline-node"><div class="timeline-circle"></div></div><div class="timeline-body"><div class="timeline-time">22:00<span class="timeline-loc">1階：バスルーム</span></div><div class="timeline-card"><h4>LIXIL SPAGE（リクシル スパージュ）の極上バスタイムで、一日の疲れを解きほぐす</h4><p>肩湯と心地よい空間設計に癒やされる高級スパのような時間。静かな夜のなかで、明日への活力をじっくりと養います。</p><img src="img/16.jpg" alt="LIXIL SPAGE（リクシル スパージュ）の肩湯に包まれるバスタイム" width="896" height="556" loading="lazy" decoding="async"><p class="timeline-note">※写真はLIXIL SPAGE（リクシル スパージュ）のイメージです。実際の仕様とは異なる場合があります。</p></div></div></div></div></div></section>
+<section class="experience" id="experience"><div class="container"><div style="text-align:center"><div class="section-label">＼この邸宅だけの特別な体験／</div><h2 class="section-title"><span style="color:#6E4F22">屋上×全館空調</span>で味わう<br>ふたつの極上ゆとり体験</h2><p class="experience-note">※体験は任意です</p></div><div class="experience-grid"><div class="experience-card fade-in"><div class="experience-img taikan-imgs"><img src="img/taiken-roof.jpg" alt="屋上スカイテラス体験" class="taikan-photo" width="1200" height="800" loading="lazy" decoding="async"><img src="img/taikan-okujyo-icon.png" alt="実際にお掛けいただけるチェアーをご用意" class="taikan-badge" width="560" height="114" loading="lazy" decoding="async"></div><h3><span style="font-size:.7em;font-weight:600">-贅沢な開放感-</span><br>澄みきった冬空を独占する<br><span style="color:#6E4F22;font-size:1.35em">屋上スカイテラス体験</span></h3><p>螺旋階段を上がった先に広がる33.88帖の屋上テラス。実際にテーブルと椅子をご用意していますので、人目を気にせずにくつろぐ開放的な時間を。</p><p class="timeline-note" style="font-size:.6875rem">※写真はイメージです。ご来場の時間・天候によって見える景色が様々です。</p></div><div class="experience-card fade-in"><div class="experience-img taikan-imgs"><img src="img/taiken-zkucho.jpg" alt="全館空調Z空調のLDK" class="taikan-photo" width="1200" height="800" loading="lazy" decoding="async"><img src="img/taikan-z-icon.png" alt="快適ストレスゼロ体験" class="taikan-badge" width="560" height="115" loading="lazy" decoding="async"></div><h3><span style="font-size:.7em;font-weight:600">-寒暖差・湿気・花粉も気にしない家じゅうサラっと-</span><br>家族の居場所が広がる<br><span style="color:#6E4F22;font-size:1.35em">全館空調クリーン空気体験</span></h3><p>部屋ごとの温度差や季節の湿度差による、ヒヤっ、モヤっといった不快感をゼロにする全館空調「Z空調」。家じゅうを結ぶ途切れない心地よさを現地で。</p></div></div><div class="wstep-cta fade-in"><p class="wstep-cta-lead">写真では伝わらない「広さ」と「心地よさ」を実際の家で体感してみませんか？</p><div class="cta-btn-wrap"><div class="cta-pair"><a href="#form" class="cta-btn cta-btn--large"><span class="cta-btn-main">この物件の内覧を予約する</span></a><a href="#form" class="cta-btn cta-btn--large cta-btn--outline" data-mode="brochure"><span class="cta-btn-main">物件資料を請求する</span></a></div><div class="cta-microcopy">※内覧・ご相談すべて無料です</div></div></div></div></section><section class="dream-day" id="lifestyle"><div class="container"><div class="dream-header"><h2 class="section-title">好きな場所で<br>好きなことをして過ごす</h2></div><div class="timeline"><div class="timeline-bg-line"></div><div class="timeline-track"></div><div class="timeline-item fade-in"><div class="timeline-node"><div class="timeline-circle"></div></div><div class="timeline-body"><div class="timeline-time">07:30<span class="timeline-loc">1階：個室</span></div><div class="timeline-card"><h4>朝の光が差し込む個室で、思い思いの朝を迎える</h4><p>それぞれの部屋で心地よく目覚める静かな午前中。洗面からクローゼットへのスムーズな動線で、朝の支度も穏やかに進みます。</p><img src="img/13.jpg" alt="朝の光が差し込む個室でのひととき" width="1200" height="800" loading="lazy" decoding="async"></div></div></div><div class="timeline-item fade-in"><div class="timeline-node"><div class="timeline-circle"></div></div><div class="timeline-body"><div class="timeline-time">09:00<span class="timeline-loc">2階：LDK</span></div><div class="timeline-card"><h4>39.5帖の大空間に集まり、笑顔が広がるホリデーブランチ</h4><p>天井高2,700mmの開放的なLDKに家族が集う時間。広々としたキッチンで親子で手作りパンにチャレンジ。ゆっくりとブランチを囲み、今日の予定を語り合います。</p><img src="img/8.jpg" alt="39.5帖のLDKに家族が集うブランチタイム" width="1200" height="800" loading="lazy" decoding="async"></div></div></div><div class="timeline-item fade-in"><div class="timeline-node"><div class="timeline-circle"></div></div><div class="timeline-body"><div class="timeline-time">15:00<span class="timeline-loc">家事＆お出かけ</span></div><div class="timeline-card"><h4>家事をパパッと短縮して、午後は家族でお気に入りの場所へ</h4><p>「洗う・干す・しまう」が1階で完結するから、面倒な洗濯物運びもゼロ。浮いた時間で、心にゆとりを持って休日のお買い物へ。</p><img src="img/15.jpg" alt="散歩に出かける前、玄関ホールで愛犬を囲む家族" width="1200" height="799" loading="lazy" decoding="async"></div></div></div><div class="timeline-item fade-in"><div class="timeline-node"><div class="timeline-circle"></div></div><div class="timeline-body"><div class="timeline-time">19:00<span class="timeline-loc">屋上：スカイテラス</span></div><div class="timeline-card"><h4>秋風を感じながら、屋上テラスで贅沢なプライベートシアター</h4><p>33.88帖の広大なテラスで夜空の下の映画鑑賞。人目を気にせず、心地よい秋風と星空に包まれる特別な夜のひとときです。</p><img src="img/14.jpg" alt="屋上テラスで過ごす特別な夜のひととき" width="1200" height="800" loading="lazy" decoding="async"></div></div></div><div class="timeline-item fade-in"><div class="timeline-node"><div class="timeline-circle"></div></div><div class="timeline-body"><div class="timeline-time">22:00<span class="timeline-loc">1階：バスルーム</span></div><div class="timeline-card"><h4>LIXIL SPAGE（リクシル スパージュ）の極上バスタイムで、一日の疲れを解きほぐす</h4><p>肩湯と心地よい空間設計に癒やされる高級スパのような時間。静かな夜のなかで、明日への活力をじっくりと養います。</p><img src="img/16.jpg" alt="LIXIL SPAGE（リクシル スパージュ）の肩湯に包まれるバスタイム" width="896" height="556" loading="lazy" decoding="async"><p class="timeline-note">※写真はLIXIL SPAGE（リクシル スパージュ）のイメージです。実際の仕様とは異なる場合があります。</p></div></div></div></div></div></section>
 <section class="cta-section" id="reserve">
 
 <div class="container">
@@ -524,7 +525,7 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 <div class="cta-microcopy">※内覧・ご相談すべて無料です</div>
 <div class="cta-pair">
 <a href="#form" class="cta-btn cta-btn--large"><span class="cta-btn-main">この物件の内覧を予約する</span></a>
-<a href="#" class="cta-btn cta-btn--large cta-btn--outline-light"><span class="cta-btn-main">物件資料を請求する</span></a>
+<a href="#form" class="cta-btn cta-btn--large cta-btn--outline-light" data-mode="brochure"><span class="cta-btn-main">物件資料を請求する</span></a>
 </div>
 </div>
 <div class="cta-info-list">
@@ -545,15 +546,15 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 </div>
 </section>
 <section class="details" id="details"><div class="container"><div class="section-label" style="text-align:center">Details</div><h2 class="section-title" style="text-align:center">物件概要</h2><div class="details-grid"><div class="details-map"><iframe class="map-pc" title="美しが丘4丁目 邸宅周辺の地図" src="https://maps.google.com/maps?q=35.582896,139.549855&z=17&hl=ja&output=embed" width="600" height="450" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><iframe class="map-sp" title="美しが丘4丁目 邸宅周辺の地図" src="https://maps.google.com/maps?q=35.582896,139.549855&z=17&hl=ja&output=embed" width="400" height="300" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div><div class="details-table"><dl><dt>価格</dt><dd><strong style="font-size:1.1875rem;color:#9C7A3C">24,800万円</strong>（税込）</dd><dt>取引態様</dt><dd>売主</dd><dt class="dt-before-map">所在地</dt><dd class="dd-before-map">神奈川県横浜市青葉区美しが丘4丁目32番<br><small>※住居表示は決定前のため、詳細な所在地は担当者よりご案内いたします</small></dd><div class="details-map-inline"><iframe title="美しが丘4丁目 邸宅周辺の地図" src="https://maps.google.com/maps?q=35.582896,139.549855&z=17&hl=ja&output=embed" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div><dt>交通アクセス</dt><dd>東急田園都市線「たまプラーザ」駅 徒歩14分<br>東急バス「平川」バス停 徒歩4分<br><small>※最寄り駅・バス停でのお待ち合わせ等につきましてもご相談下さい<br>※ご予約の確認ができ次第、担当者より詳細なご連絡を致します</small></dd><dt>完成・引渡し</dt><dd>2026年9月 完成予定<br><small>※内覧は完成状況に応じてご案内いたします</small></dd><dt>駐車場</dt><dd>有り（敷地内3台・屋根なし）</dd><dt>来場・相談費用</dt><dd>完全無料</dd><dt>備考1</dt><dd>第一種低層住居専用地域｜第1種高度地区<br>建ぺい率46.07%（許容50%）｜容積率79.83%（許容80%）</dd><dt>工法</dt><dd>木造2階建て（PH／ペントハウス付）・木造軸組工法（モノコック工法）<br><small>※制震装置（ミューダム）採用</small></dd><dt>間取り</dt><dd>3LDK＋WIC×3＋SIC＋パントリー＋ルーフバルコニー</dd><dt>敷地面積・延べ床面積</dt><dd>敷地面積 230.18㎡（69.62坪）<br>延床面積 183.74㎡（55.58坪）<br><small>建築面積106.04㎡<br>1階93.37㎡・2階86.37㎡・PH階4.00㎡</small></dd><dt>空調・換気</dt><dd>全館空調「Z空調」（全熱交換器付・第一種換気）<br>ビルトインエアコン＋ステンレス床吹出口ガラリ<br>LDKにガス温水式床暖房（リンナイ）</dd><dt>断熱・開口部</dt><dd>屋根：吹付硬質ウレタンフォーム 厚190<br>天井：高性能グラスウール14K 厚155／壁：同 厚105<br>床：吹付硬質ウレタンフォーム 厚200<br>開口部：Low-E複層ガラス（アルゴンガス入り）</dd><dt>主な広さ</dt><dd>LDK 39.5帖（リビング18.00帖／ダイニング11.07帖／キッチン7.38帖／ホール3帖・天井高2,700mm）<br>パントリー 4.45㎡<br>ルーフバルコニー 55.90㎡（33.88帖）<br>主寝室 9.06帖／洋室 6.00帖×2</dd><dt>認証・受賞</dt><dd>German Design Award 2027 受賞</dd><dt>備考2</dt><dd>収納7カ所・合計約27㎡（1階5カ所／2階2カ所）、1階で完結する家事動線、2階は39.5帖のワンフロアLDK、屋上は33.88帖のルーフバルコニー。全館空調「Z空調」、ガス温水式床暖房、鉄骨螺旋階段を備えた邸宅です。</dd></dl></div></div></div></section>
-<section class="steps" id="steps"><div class="container"><div class="steps-header"><div class="section-label">Flow</div><h2 class="section-title">予約から内覧までの流れ</h2><p class="section-subtitle">＼初めての方でも安心／<br><span style="font-weight:600">ご予約から当日までのシンプルな3ステップ</span></p></div><div class="steps-grid"><div class="step-card fade-in"><div class="step-number">01</div><h3>WEBから予約申込み</h3><img src="img/gengaku1.jpg" alt="WEBから予約申込み" class="step-img" width="900" height="600" loading="lazy" decoding="async"><p>本ページの「内覧予約ボタン」から、ご希望の日時を選択して送信してください。24時間いつでも受け付けております。</p></div><div class="step-card fade-in"><div class="step-number">02</div><h3>スタッフより確認のご連絡</h3><img src="img/gengaku2.jpg" alt="スタッフより確認のご連絡" class="step-img" width="900" height="600" loading="lazy" decoding="async"><p>お申込み内容を確認後、3営業日以内に担当スタッフよりお電話またはメールにてご連絡を差し上げます。この際、当日の詳細な集合場所や、お車でお越しの方には駐車スペースのご案内も併せて行います。これにて予約完了です！<br><small style="font-size:14px">※火曜・水曜は定休日となります</small></p></div><div class="step-card fade-in"><div class="step-number">03</div><h3>現地にて内覧</h3><img src="img/gengaku3.jpg" alt="現地にて内覧" class="step-img" width="900" height="599" loading="lazy" decoding="async"><p>所要時間：約60〜90分<br>当日は現地（美しが丘）へ直接お越しください。スタッフが同行し物件をご案内します。疑問点や家づくりのご相談など、お気軽にお話しください。</p></div></div><div style="text-align:center;margin-top:clamp(40px,5vw,56px)" class="cta-pair"><a href="#form" class="cta-btn">この物件の内覧を予約する</a><a href="#" class="cta-btn cta-btn--outline">物件資料を請求する</a></div></div></section>
+<section class="steps" id="steps"><div class="container"><div class="steps-header"><div class="section-label">Flow</div><h2 class="section-title">予約から内覧までの流れ</h2><p class="section-subtitle">＼初めての方でも安心／<br><span style="font-weight:600">ご予約から当日までのシンプルな3ステップ</span></p></div><div class="steps-grid"><div class="step-card fade-in"><div class="step-number">01</div><h3>WEBから予約申込み</h3><img src="img/gengaku1.jpg" alt="WEBから予約申込み" class="step-img" width="900" height="600" loading="lazy" decoding="async"><p>本ページの「内覧予約ボタン」から、ご希望の日時を選択して送信してください。24時間いつでも受け付けております。</p></div><div class="step-card fade-in"><div class="step-number">02</div><h3>スタッフより確認のご連絡</h3><img src="img/gengaku2.jpg" alt="スタッフより確認のご連絡" class="step-img" width="900" height="600" loading="lazy" decoding="async"><p>お申込み内容を確認後、3営業日以内に担当スタッフよりお電話またはメールにてご連絡を差し上げます。この際、当日の詳細な集合場所や、お車でお越しの方には駐車スペースのご案内も併せて行います。これにて予約完了です！<br><small style="font-size:14px">※火曜・水曜は定休日となります</small></p></div><div class="step-card fade-in"><div class="step-number">03</div><h3>現地にて内覧</h3><img src="img/gengaku3.jpg" alt="現地にて内覧" class="step-img" width="900" height="599" loading="lazy" decoding="async"><p>所要時間：約60〜90分<br>当日は現地（美しが丘）へ直接お越しください。スタッフが同行し物件をご案内します。疑問点や家づくりのご相談など、お気軽にお話しください。</p></div></div><div style="text-align:center;margin-top:clamp(40px,5vw,56px)" class="cta-pair"><a href="#form" class="cta-btn">この物件の内覧を予約する</a><a href="#form" class="cta-btn cta-btn--outline" data-mode="brochure">物件資料を請求する</a></div></div></section>
 <section class="faq" id="faq"><div class="container"><div class="faq-header"><div class="section-label">FAQ</div><h2 class="section-title">よくあるご質問</h2><p class="section-subtitle">「気になるけれど、まだ予約は早いかな？」と迷われている方へ。<br>皆様からよく頂くご質問にお答えします。</p></div><div class="faq-list"><div class="faq-item"><button class="faq-question" onclick="this.parentElement.classList.toggle('is-open')"><span class="faq-q-mark">Q.</span><span>内覧に費用はかかりますか？</span><span class="faq-toggle"></span></button><div class="faq-answer"><div class="faq-answer-inner">いいえ、内覧・ご相談はすべて無料です。現地でのご案内はもちろん、家づくりのご相談についても一切費用はかかりません。「まずは実物を見てみたい」という気軽な気持ちで、安心してお越しください。</div></div></div><div class="faq-item"><button class="faq-question" onclick="this.parentElement.classList.toggle('is-open')"><span class="faq-q-mark">Q.</span><span>予約なしで当日行っても見られますか？</span><span class="faq-toggle"></span></button><div class="faq-answer"><div class="faq-answer-inner">ご案内は完全予約制となっております。プロのスタッフが丁寧にご案内できるよう、枠数を絞って開催しております。事前のご予約をお願いいたします。</div></div></div><div class="faq-item"><button class="faq-question" onclick="this.parentElement.classList.toggle('is-open')"><span class="faq-q-mark">Q.</span><span>内覧の予約はいつまでにすればよいですか？</span><span class="faq-toggle"></span></button><div class="faq-answer"><div class="faq-answer-inner">前日まで、WEBサイトより受け付けております。枠が埋まり次第終了となりますので、特に連休中のご内覧をご希望の場合は、お早めの確保をおすすめいたします。<br>※当日の場合は、<a href="tel:0120021541" style="text-decoration:underline;color:inherit">0120-021-541</a>までご連絡くださいませ。</div></div></div><div class="faq-item"><button class="faq-question" onclick="this.parentElement.classList.toggle('is-open')"><span class="faq-q-mark">Q.</span><span>内覧にはどれくらい時間がかかりますか？</span><span class="faq-toggle"></span></button><div class="faq-answer"><div class="faq-answer-inner">おおよそ60分〜90分ほどです。「サッと見たい」「設備について詳しく聞きたい」など、お客様のご都合に合わせて調整可能ですので、当日スタッフにお気軽にお申し付けください。</div></div></div><div class="faq-item"><button class="faq-question" onclick="this.parentElement.classList.toggle('is-open')"><span class="faq-q-mark">Q.</span><span>子供と一緒に内覧しても大丈夫ですか？</span><span class="faq-toggle"></span></button><div class="faq-answer"><div class="faq-answer-inner">もちろんです！ぜひご家族でお越しください。スタッフもしっかりサポートいたしますので、安心してお連れください。</div></div></div><div class="faq-item"><button class="faq-question" onclick="this.parentElement.classList.toggle('is-open')"><span class="faq-q-mark">Q.</span><span>収納の中も見られますか？採寸や撮影はできますか？</span><span class="faq-toggle"></span></button><div class="faq-answer"><div class="faq-answer-inner">はい、7カ所すべての収納を開けてご覧いただけます。メジャーでの採寸も、お写真の撮影も自由です。「今の家の荷物が本当に入るか」を確かめていただくのが、この邸宅内覧のいちばんの目的です。お手持ちの家具のサイズをメモしてお越しいただくと、より具体的にイメージいただけます。</div></div></div><div class="faq-item"><button class="faq-question" onclick="this.parentElement.classList.toggle('is-open')"><span class="faq-q-mark">Q.</span><span>全館空調「Z空調」は当日体感できますか？</span><span class="faq-toggle"></span></button><div class="faq-answer"><div class="faq-answer-inner">はい、稼働した状態でご案内します。1階の寝室から2階のLDK、廊下や洗面室まで歩いていただき、部屋ごとの温度差がないことを実際に確かめてください。運転音の大きさ、床のステンレスガラリの位置と風の当たり方、フィルターのお手入れ方法やランニングコストの考え方についても、スタッフがその場でご説明します。</div></div></div><div class="faq-item"><button class="faq-question" onclick="this.parentElement.classList.toggle('is-open')"><span class="faq-q-mark">Q.</span><span>「たまプラーザ駅」からはどうやって行けばよいですか？</span><span class="faq-toggle"></span></button><div class="faq-answer"><div class="faq-answer-inner">東急バスをご利用の場合、「平川」バス停から徒歩約4分です。徒歩の場合はおよそ14分。お車でお越しの場合は敷地内に3台分の駐車スペースをご用意しております。ご予約時にお越しの手段をお知らせいただければ、詳しい道順をご案内いたします。</div></div></div><div class="faq-item"><button class="faq-question" onclick="this.parentElement.classList.toggle('is-open')"><span class="faq-q-mark">Q.</span><span>まだ検討し始めたばかりですが、内覧だけでも良いですか？</span><span class="faq-toggle"></span></button><div class="faq-answer"><div class="faq-answer-inner">もちろんです！大歓迎でございます。具体的なプランがなくても、インスピレーションを膨らませる場としてご活用ください。</div></div></div><div class="faq-item"><button class="faq-question" onclick="this.parentElement.classList.toggle('is-open')"><span class="faq-q-mark">Q.</span><span>営業がしつこくないか心配です…</span><span class="faq-toggle"></span></button><div class="faq-answer"><div class="faq-answer-inner">ご安心ください。強引な勧誘やしつこいお電話は一切いたしません。あくまでお客様のペースで、楽しみながらご覧いただくことを大切にしています。</div></div></div></div></div>
 <div style="text-align:center;margin-top:40px" class="cta-pair">
 <a href="#form" class="cta-btn">この物件の内覧を予約する</a>
-<a href="#" class="cta-btn cta-btn--outline">物件資料を請求する</a>
+<a href="#form" class="cta-btn cta-btn--outline" data-mode="brochure">物件資料を請求する</a>
 </div>
 </div></section>
 <section class="company" id="company"><div class="container"><div class="company-inner"><div class="company-content" style="text-align:center"><div class="section-label">About Us</div><h2 class="section-title">プリンシパルホーム</h2><p class="section-subtitle" style="text-align:center">東京・神奈川エリアで22年以上、累計2,000棟を超える実績。狭い土地に広い家を実現する「弊社独自の体積設計」で、数多くのご家族の夢を形にしてきました。</p></div><div class="company-photo"><img src="img/about_us.jpg" alt="プリンシパルホーム" style="width:100%;height:100%;border-radius:8px;object-fit:cover;display:block" width="1200" height="800" loading="lazy" decoding="async"></div></div><div class="company-detail"><h3 class="company-detail-title">企業情報</h3><dl class="company-detail-table"><dt>会社名</dt><dd>株式会社 プリンシパルホーム</dd><dt>所在地</dt><dd><strong>【本社】</strong>〒194-0012 <a href="https://maps.app.goo.gl/MEjYuYZ5FmELgLDJ6" target="_blank" rel="noopener" aria-label="本社の地図（Googleマップ・別のタブで開きます）" style="text-decoration:underline;text-underline-offset:3px">東京都町田市金森3丁目23-11</a><br>TEL：042-706-8386（代表）FAX：042-706-8387<br><br><strong>【横浜支店】</strong>〒231-0011 横浜市中区太田町4丁目48番地川島ビル5階 TEL：045-227-7557（代表）FAX：045-227-7558<br><br><strong>【シカゴ支社】</strong>Principal Home U.S.A. Inc.,<br>6127 South University Avenue Ste 110B<br>Chicago, IL 60637<br>TEL：312-593-8591<br><br><strong>【京都事業推進室】</strong>〒612-8445 京都府京都市伏見区竹田浄菩提院町195<br><a href="https://re-kyu.jp/" target="_blank" rel="noopener">https://re-kyu.jp/</a></dd><dt>設立</dt><dd>平成16年12月1日</dd><dt>資本金</dt><dd>9,500万円</dd><dt>代表者</dt><dd>代表取締役 玉井 圭</dd><dt>事業内容</dt><dd>土木及び建築工事の施工/設計・監理及び請負／住宅の増改築/建替え及び住宅リフォーム／不動産の売買/仲介/賃貸/管理及び鑑定評価に関する事業／不動産の有効利用に関するコンサルタント業務／損害保険代理業</dd><dt>免許番号</dt><dd>【建設業許可】東京都知事（特-8）第162397号<br>【宅建業免許】国土交通大臣（3）第8714号<br>【一級建築士事務所登録】東京都知事登録第67412号</dd><dt>加盟団体</dt><dd>公益社団法人全国宅地建物取引業協会会員/公益社団法人東京都宅地建物取引業協会会員/公益社団法人首都圏不動産公正取引協議会加盟/住宅保証機構株式会社/財団法人神奈川県建築安全協会</dd><dt>委託研究</dt><dd>研究題目「換気量と結露についての分析」<br>より快適な住まいづくりを目指し平成26年5月21日より<br>学校法人神奈川大学様に上記研究を委託しております。</dd></dl></div></div></div></section>
-<section class="final-cta"><div class="container"><h2 class="section-title">ゆとりのある暮らしを、<br>ここから。</h2><p>まずは現地で、1階・2階・屋上へと続くゆとりを歩いて確かめてください。</p><div style="display:inline-flex;flex-direction:column;align-items:stretch;gap:16px"><div class="cta-btn-wrap"><div class="cta-microcopy">※内覧・ご相談すべて無料です</div><div class="cta-pair"><a href="#form" class="cta-btn cta-btn--large"><span class="cta-btn-main">この物件の内覧を予約する</span></a><a href="#" class="cta-btn cta-btn--large cta-btn--outline-light"><span class="cta-btn-main">物件資料を請求する</span></a></div></div><div class="final-cta-phone" style="opacity:1"><a href="tel:0120021541" style="display:flex;flex-direction:column;align-items:center;background:transparent;color:#fff;padding:9px 32px;border:2px solid #fff;text-decoration:none;width:100%;box-sizing:border-box"><span style="font-size:.875rem;font-weight:700;letter-spacing:.06em">当日のお問い合わせ</span><span style="font-size:1.125rem;font-weight:700;letter-spacing:.04em">☎︎ 0120-021-541</span></a></div></div></div></section>
+<section class="final-cta"><div class="container"><h2 class="section-title">ゆとりのある暮らしを、<br>ここから。</h2><p>まずは現地で、1階・2階・屋上へと続くゆとりを歩いて確かめてください。</p><div style="display:inline-flex;flex-direction:column;align-items:stretch;gap:16px"><div class="cta-btn-wrap"><div class="cta-microcopy">※内覧・ご相談すべて無料です</div><div class="cta-pair"><a href="#form" class="cta-btn cta-btn--large"><span class="cta-btn-main">この物件の内覧を予約する</span></a><a href="#form" class="cta-btn cta-btn--large cta-btn--outline-light" data-mode="brochure"><span class="cta-btn-main">物件資料を請求する</span></a></div></div><div class="final-cta-phone" style="opacity:1"><a href="tel:0120021541" style="display:flex;flex-direction:column;align-items:center;background:transparent;color:#fff;padding:9px 32px;border:2px solid #fff;text-decoration:none;width:100%;box-sizing:border-box"><span style="font-size:.875rem;font-weight:700;letter-spacing:.06em">当日のお問い合わせ</span><span style="font-size:1.125rem;font-weight:700;letter-spacing:.04em">☎︎ 0120-021-541</span></a></div></div></div></section>
 <footer class="footer"><div class="container"><div style="margin-bottom:16px;"><a href="https://pr-h.net/" target="_blank" rel="noopener"><img src="parts/logo.png" alt="Principal Home" width="1024" height="97" style="height:17px;width:auto;max-width:none;max-height:none;aspect-ratio:1024/97;opacity:0.7;filter:brightness(0) invert(1);display:block;margin:0 auto;" loading="lazy" decoding="async"></a></div><p>&copy; Principal Home Inc. All Rights Reserved.</p></div></footer>
 <div class="floating-cta"><a href="#form" class="cta-btn">内覧予約・資料請求はこちら</a></div>
 <!-- ===== フォームポップアップモーダル ===== -->
@@ -564,8 +565,12 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 
     <!-- ステップ1: フォーム入力 -->
     <div class="form-popup-step is-active" id="formStepInput">
-      <h2 class="form-popup-title">邸宅内覧予約フォーム</h2>
-      <p class="form-popup-subtitle">ご入力いただいた内容を確認後、<br>担当スタッフより3営業日以内に<br class="sp-br">ご連絡いたします。</p>
+      <h2 class="form-popup-title" id="formPopupTitle">邸宅内覧予約フォーム</h2>
+      <p class="form-popup-subtitle" id="formPopupSubtitle">ご入力いただいた内容を確認後、<br>担当スタッフより3営業日以内に<br class="sp-br">ご連絡いたします。</p>
+      <div class="form-mode-tabs" role="tablist" aria-label="お申し込みの種類">
+        <button type="button" class="form-mode-tab is-active" data-mode="viewing" role="tab" aria-selected="true">内覧予約</button>
+        <button type="button" class="form-mode-tab" data-mode="brochure" role="tab" aria-selected="false">資料請求</button>
+      </div>
       <form class="reserve-form" id="reserveForm" novalidate>
         <input type="hidden" name="property" value="美しが丘4丁目">
         <input type="hidden" name="from" value="instagram_utukushigaoka">
@@ -581,6 +586,7 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 
         <hr class="form-divider">
 
+        <div class="form-datetime-block" id="formDatetimeBlock">
         <p class="form-label" style="margin-bottom:14px;font-size:.9375rem;color:var(--text-heading)">ご希望の内覧日時</p>
         <div class="form-row">
           <div class="form-group">
@@ -651,6 +657,7 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
           <p>※翌日以降の日付をご指定ください<br>※当日のご予約は、お電話にてお申込み下さい<br><a href="tel:0120021541" style="font-weight:700;color:var(--accent-primary)">0120-021-541</a></p>
           <p style="font-weight:600;color:var(--accent-primary)">※毎週火・水曜日定休</p>
         </div>
+        </div>
 
         <hr class="form-divider">
 
@@ -713,11 +720,11 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
     <!-- ステップ2: 確認画面 -->
     <div class="form-popup-step" id="formStepConfirm">
       <h2 class="form-popup-title">入力内容の確認</h2>
-      <p class="form-popup-subtitle">以下の内容でご予約を申し込みます。<br>内容をご確認の上、<br>「予約を申し込む」ボタンを<br>押してください。</p>
+      <p class="form-popup-subtitle" id="formConfirmSubtitle">以下の内容でご予約を申し込みます。<br>内容をご確認の上、<br>「予約を申し込む」ボタンを<br>押してください。</p>
       <table class="popup-confirm-table" id="popupConfirmTable"></table>
       <div class="popup-confirm-actions">
         <button type="button" class="cta-btn cta-btn--large" id="popupSubmitBtn" style="min-width:280px">
-          <span class="cta-btn-main">予約を申し込む</span>
+          <span class="cta-btn-main" id="popupSubmitLabel">予約を申し込む</span>
         </button>
         <button type="button" class="popup-back-btn" id="popupBackBtn">&larr; 入力画面に戻る</button>
         <p class="form-submit-note">※内覧・ご相談はすべて無料です</p>
@@ -737,13 +744,13 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
     <div class="thankyou-icon">
       <svg viewBox="0 0 24 24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
     </div>
-    <h1 class="thankyou-title">ご予約ありがとうございます</h1>
+    <h1 class="thankyou-title" id="thankyouTitle">ご予約ありがとうございます</h1>
     <p class="thankyou-body">
-      お申し込み内容を確認後、<br>3営業日以内に担当スタッフより<br>お電話またはメールにてご連絡いたします。<br><br>
+      <span id="thankyouBodyMain">お申し込み内容を確認後、<br>3営業日以内に担当スタッフより<br>お電話またはメールにてご連絡いたします。</span><br><br>
       <span class="thankyou-note" id="thankyouClosedNote"></span>
     </p>
     <p class="thankyou-tel">
-      お急ぎの方・当日のご予約はお電話ください<br>
+      <span id="thankyouTelLabel">お急ぎの方・当日のご予約はお電話ください</span><br>
       <a href="tel:0120021541">0120-021-541</a>
       <span>受付 9:30-18:00</span>
     </p>
@@ -763,7 +770,7 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 <script>
 const h=document.getElementById('header');const bt=document.getElementById('backTop');const fc=document.querySelector('.floating-cta');let lastScrollY=window.scrollY;window.addEventListener('scroll',()=>{const currentScrollY=window.scrollY;h.classList.toggle('scrolled',currentScrollY>50);if(window.innerWidth>870||currentScrollY<=window.innerHeight){h.classList.remove('is-hidden');}else if(currentScrollY>lastScrollY){h.classList.add('is-hidden');}else{h.classList.remove('is-hidden');}lastScrollY=currentScrollY;bt.classList.toggle('visible',currentScrollY>window.innerHeight);if(fc)fc.classList.toggle('is-visible',currentScrollY>window.innerHeight*1.2);},{passive:true});bt.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
 const f=document.querySelectorAll('.fade-in');const o=new IntersectionObserver(e=>{e.forEach((en,i)=>{if(en.isIntersecting){setTimeout(()=>en.target.classList.add('is-visible'),i*80);o.unobserve(en.target)}})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});f.forEach(el=>o.observe(el));const sg=document.querySelector('.steps-grid');if(sg){const lo=new IntersectionObserver(e=>{if(e[0].isIntersecting){sg.classList.add('line-visible');lo.unobserve(sg)}},{threshold:.3});lo.observe(sg);}
-document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();var href=a.getAttribute('href');if(href==='#form'){openFormPopup();return;}const t=document.querySelector(href);if(t){const y=t.getBoundingClientRect().top+window.scrollY-80;window.scrollTo({top:y,behavior:'smooth'})}})});
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();var href=a.getAttribute('href');if(href==='#form'){openFormPopup(a.getAttribute('data-mode'));return;}const t=document.querySelector(href);if(t){const y=t.getBoundingClientRect().top+window.scrollY-80;window.scrollTo({top:y,behavior:'smooth'})}})});
 
 // Hero slideshow: Ken Burns zoom persists during crossfade
 (function(){
@@ -977,7 +984,7 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click'
 <!-- ===== ポップアップフォーム処理 ===== -->
 <script>
 // ポップアップ開閉（グローバル関数）
-function openFormPopup(){
+function openFormPopup(mode){
   var popup = document.getElementById('formPopup');
   var stepInput = document.getElementById('formStepInput');
   var stepConfirm = document.getElementById('formStepConfirm');
@@ -986,6 +993,7 @@ function openFormPopup(){
   popup.classList.add('is-open');
   document.body.style.overflow = 'hidden';
   popup.scrollTop = 0;
+  if(window.setFormMode) window.setFormMode(mode || 'viewing');
 }
 function closeFormPopup(){
   var popup = document.getElementById('formPopup');
@@ -1163,7 +1171,11 @@ function closeFormPopup(){
 
   // ボタン活性化チェック
   var submitBtn = document.getElementById('f-submit');
-  var requiredIds = ['f-date1','f-time1','f-lastname','f-firstname','f-tel','f-email','f-email2'];
+  function getRequiredIds(mode){
+    var base = ['f-lastname','f-firstname','f-tel','f-email','f-email2'];
+    return (mode === 'brochure') ? base : ['f-date1','f-time1'].concat(base);
+  }
+  var requiredIds = getRequiredIds('viewing');
   var agreeChk = document.getElementById('f-agree');
 
   function updateBtn(){
@@ -1185,6 +1197,55 @@ function closeFormPopup(){
   });
   if(agreeChk) agreeChk.addEventListener('change', updateBtn);
   updateBtn();
+
+  // ===== 申込モード切替（内覧予約 viewing / 資料請求 brochure）｜HASE（https://prcs-one.net/hase/）のフォーム仕様に合わせた =====
+  var FORM_MODE_TEXT = {
+    viewing: {
+      title: '邸宅内覧予約フォーム',
+      lead: 'ご入力いただいた内容を確認後、<br>担当スタッフより3営業日以内に<br class="sp-br">ご連絡いたします。',
+      confirmLead: '以下の内容でご予約を申し込みます。<br>内容をご確認の上、<br>「予約を申し込む」ボタンを<br>押してください。',
+      submit: '予約を申し込む',
+      thanksTitle: 'ご予約ありがとうございます',
+      thanksBody: 'お申し込み内容を確認後、<br>3営業日以内に担当スタッフより<br>お電話またはメールにてご連絡いたします。',
+      telLabel: 'お急ぎの方・当日のご予約はお電話ください'
+    },
+    brochure: {
+      title: '物件資料請求フォーム',
+      lead: 'ご入力いただいたメールアドレス宛に、<br>担当スタッフより物件資料を<br class="sp-br">お送りいたします。',
+      confirmLead: '以下の内容で資料請求を申し込みます。<br>内容をご確認の上、<br>「資料を請求する」ボタンを<br>押してください。',
+      submit: '資料を請求する',
+      thanksTitle: '資料請求ありがとうございます',
+      thanksBody: 'ご入力いただいたメールアドレス宛に、<br>3営業日以内に担当スタッフより<br>物件資料をお送りいたします。',
+      telLabel: 'お急ぎの方・ご不明点はお電話ください'
+    }
+  };
+  var datetimeBlock = document.getElementById('formDatetimeBlock');
+  var f1 = document.getElementById('f-date1');
+  var f1t = document.getElementById('f-time1');
+  function setFormMode(mode){
+    mode = (mode === 'brochure') ? 'brochure' : 'viewing';
+    popup.setAttribute('data-mode', mode);
+    var t = FORM_MODE_TEXT[mode];
+    var el;
+    el = document.getElementById('formPopupTitle');    if(el) el.textContent = t.title;
+    el = document.getElementById('formPopupSubtitle'); if(el) el.innerHTML = t.lead;
+    el = document.getElementById('formConfirmSubtitle'); if(el) el.innerHTML = t.confirmLead;
+    el = document.getElementById('popupSubmitLabel'); if(el) el.textContent = t.submit;
+    document.querySelectorAll('.form-mode-tab').forEach(function(tab){
+      var on = tab.getAttribute('data-mode') === mode;
+      tab.classList.toggle('is-active', on);
+      tab.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    if(datetimeBlock) datetimeBlock.hidden = (mode === 'brochure');
+    if(f1) f1.required = (mode === 'viewing');
+    if(f1t) f1t.required = (mode === 'viewing');
+    requiredIds = getRequiredIds(mode);
+    updateBtn();
+  }
+  window.setFormMode = setFormMode;
+  document.querySelectorAll('.form-mode-tab').forEach(function(tab){
+    tab.addEventListener('click', function(){ setFormMode(tab.getAttribute('data-mode')); });
+  });
 
   // ステップ切り替え用要素
   var stepInput = document.getElementById('formStepInput');
@@ -1224,11 +1285,13 @@ function closeFormPopup(){
     var data = {};
     new FormData(form).forEach(function(v,k){ if(v) data[k]=v; });
 
-    // 確認テーブル生成
-    var fields = [
-      {key:'event',    label:'ご予約イベント'},
-      {key:'date1',    label:'第一希望日'},
-      {key:'time1',    label:'第一希望時間'},
+    // 確認テーブル生成（内覧予約／資料請求でモードが異なる）
+    var mode = popup.getAttribute('data-mode') || 'viewing';
+    var fields = [];
+    if(mode !== 'brochure') fields.push({key:'event', label:'ご予約イベント'});
+    fields.push(
+      {key:'date1',    label:'第一希望日',    optional:true},
+      {key:'time1',    label:'第一希望時間',  optional:true},
       {key:'date2',    label:'第二希望日',    optional:true},
       {key:'time2',    label:'第二希望時間',  optional:true},
       {key:'lastname', label:'姓'},
@@ -1237,7 +1300,7 @@ function closeFormPopup(){
       {key:'tel',      label:'電話番号'},
       {key:'email',    label:'メールアドレス'},
       {key:'message',  label:'ご質問・ご要望',optional:true}
-    ];
+    );
     var html = '';
     fields.forEach(function(f){
       var val = data[f.key] || '';
@@ -1253,6 +1316,7 @@ function closeFormPopup(){
 
     // 確認データを保持
     popup._formData = data;
+    popup._formMode = mode;
   });
 
   // 戻るボタン
@@ -1266,10 +1330,11 @@ function closeFormPopup(){
   popupSubmitBtn.addEventListener('click', function(){
     var data = popup._formData;
     if(!data) return;
+    var mode = popup._formMode || 'viewing';
 
     // hidden iframe経由で送信
     // 予約システム（pr-h.net）が要求するフィールド名へ変換して送信
-    var payload = buildReservePayload(data);
+    var payload = buildReservePayload(data, mode);
 
     var tempForm = document.createElement('form');
     tempForm.method = 'POST';
@@ -1294,6 +1359,13 @@ function closeFormPopup(){
       'lpName': 'utukushigaoka'
     });
 
+    // サンクスページの文言をモードに合わせて切替
+    var tt = FORM_MODE_TEXT[mode];
+    var elTitle = document.getElementById('thankyouTitle'); if(elTitle) elTitle.textContent = tt.thanksTitle;
+    var elBody  = document.getElementById('thankyouBodyMain'); if(elBody) elBody.innerHTML = tt.thanksBody;
+    var elTel   = document.getElementById('thankyouTelLabel'); if(elTel) elTel.textContent = tt.telLabel;
+    var elClosed = document.getElementById('thankyouClosedNote'); if(elClosed) elClosed.style.display = (mode === 'brochure') ? 'none' : '';
+
     // ポップアップ閉じてサンクスページ表示
     closeFormPopup();
     document.getElementById('thankyouPage').classList.add('is-active');
@@ -1317,7 +1389,7 @@ function closeFormPopup(){
   // pr-h.net の予約システム(/reserve-thanks/)が要求するフィールド名へ変換する。
   // ここを変えると担当者へのメールが正しく届かなくなります。
   // ※ id / free_contents_name は自動返信メールの文面・振り分けに使われるため必須。
-  function buildReservePayload(d){
+  function buildReservePayload(d, mode){
     // 電話番号を3分割（090-1234-5678 / 09012345678 の双方に対応）
     var t1='', t2='', t3='';
     var raw = (d.tel || '').trim();
@@ -1368,7 +1440,8 @@ function closeFormPopup(){
       tel1: t1, tel2: t2, tel3: t3,
       email:         d.email || '',
       email_confirm: d.email_confirm || d.email || '',
-      message: d.message || ''
+      // 資料請求のみの申込みは、スタッフが一目で分かるようメッセージ欄に見出しを付記する
+      message: (mode === 'brochure' ? '【資料請求のみのお申し込みです】\n' : '') + (d.message || '')
     };
 
     // 空の項目は送信しない
