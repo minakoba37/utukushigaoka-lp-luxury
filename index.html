@@ -367,28 +367,41 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator{position:absolu
 .fv-picture{display:block;margin-top:64px}
 .fv-picture img{width:100%;height:auto;display:block}
 .fv-video-wrap{position:relative;overflow:hidden;margin-top:64px;background:#000;height:calc(100vh - 64px);height:calc(100svh - 64px)}
-.fv-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.fv-overlay-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(20,13,8,.08) 0%,rgba(20,13,8,.12) 38%,rgba(20,13,8,.60) 80%,rgba(20,13,8,.78) 100%)}
-.fv-overlay{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;color:#F7F3EA;text-shadow:0 1px 6px rgba(0,0,0,.45);padding:0 20px clamp(32px,6vw,56px)}
+.fv-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.07);animation:fvZoomSettle 10s cubic-bezier(.16,1,.3,1) both}
+.fv-overlay-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(20,13,8,.05) 0%,rgba(20,13,8,.08) 32%,rgba(20,13,8,.48) 78%,rgba(20,13,8,.74) 100%)}
+.fv-overlay{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;color:#F7F3EA;text-shadow:0 1px 8px rgba(0,0,0,.5);padding:0 24px clamp(40px,6.5vw,64px)}
 .fv-overlay-script{width:clamp(280px,42vw,480px);height:auto;display:block;margin:0 auto 6px;opacity:.95}
-.fv-overlay-eyebrow{font-size:.8125rem;font-weight:700;letter-spacing:.22em;color:var(--accent-warm);margin:0 0 10px}
-.fv-overlay-catch{font-family:var(--font-heading);font-size:clamp(1.75rem,5.4vw,3.25rem);font-weight:700;line-height:1.35;margin:0 0 clamp(12px,2.4vw,18px)}
-.fv-overlay-spec{font-size:clamp(.9375rem,1.8vw,1.0625rem);font-weight:700;line-height:1.8;letter-spacing:.02em;margin:0}
-.fv-overlay-spec-note{font-size:.75rem;opacity:.75;margin:6px 0 0;letter-spacing:.02em}
-.fv-overlay-cta{width:100%;max-width:560px;margin-top:clamp(20px,3.5vw,32px)}
+.fv-overlay-frame{position:relative;max-width:600px;padding:clamp(22px,3.6vw,36px) clamp(18px,4.5vw,40px)}
+.fv-overlay-frame::before,.fv-overlay-frame::after{content:'';position:absolute;width:34px;height:34px;border-color:var(--accent-warm);border-style:solid;pointer-events:none;opacity:0;filter:drop-shadow(0 1px 3px rgba(0,0,0,.5));animation:fvFade 1s ease .15s both}
+.fv-overlay-frame::before{top:0;left:0;border-width:2px 0 0 2px}
+.fv-overlay-frame::after{bottom:0;right:0;border-width:0 2px 2px 0}
+.fv-overlay-label{font-family:var(--font-en);font-size:.75rem;font-weight:600;letter-spacing:.34em;text-transform:uppercase;color:var(--accent-warm);margin:0 0 16px;display:flex;align-items:center;justify-content:center;gap:16px}
+.fv-overlay-label::before,.fv-overlay-label::after{content:'';width:28px;height:1px;background:currentColor;opacity:.65}
+.fv-overlay-eyebrow{font-size:.8125rem;font-weight:600;letter-spacing:.28em;color:var(--accent-warm);margin:0 0 18px;opacity:.95}
+.fv-overlay-catch{font-family:var(--font-heading);font-size:clamp(1.875rem,5vw,3.0625rem);font-weight:700;line-height:1.5;letter-spacing:.05em;margin:0}
+.fv-overlay-rule{display:block;width:42px;height:1px;background:var(--accent-warm);margin:clamp(20px,3vw,26px) auto;opacity:0}
+.fv-overlay-spec{font-size:clamp(.875rem,1.6vw,1rem);font-weight:500;line-height:1.95;letter-spacing:.07em;margin:0}
+.fv-overlay-spec-note{font-size:.6875rem;opacity:.65;margin:10px 0 0;letter-spacing:.05em}
+.fv-overlay-cta{width:100%;max-width:520px;margin-top:clamp(30px,4.5vw,42px)}
 .fv-overlay-cta .cta-pair{width:100%}
-.fv-overlay-cta .cta-btn--outline-light{border-color:#fff;color:#fff}
+.fv-overlay-cta .cta-btn--large{border-radius:2px;letter-spacing:.1em}
+.fv-overlay-cta .cta-btn--outline-light{border-color:#fff;color:#fff;border-radius:2px}
 .fv-overlay-cta .cta-btn--outline-light:hover{background:rgba(255,255,255,.14)}
-.fv-overlay-note{font-size:.8125rem;color:#F7F3EA;opacity:.85;margin:14px 0 0;letter-spacing:.03em}
-@media(max-width:768px){.fv-overlay-script{width:clamp(230px,62vw,340px)}.fv-overlay-catch{font-size:clamp(1.625rem,7vw,2.25rem)}.fv-overlay{padding-bottom:clamp(24px,7vw,40px)}}
-@keyframes fvReveal{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
-.fv-overlay-eyebrow,.fv-overlay-catch,.fv-overlay-spec,.fv-overlay-spec-note,.fv-overlay-cta{opacity:0;animation:fvReveal 1s cubic-bezier(.16,1,.3,1) both}
-.fv-overlay-eyebrow{animation-delay:.3s}
-.fv-overlay-catch{animation-delay:.48s}
-.fv-overlay-spec{animation-delay:.7s}
-.fv-overlay-spec-note{animation-delay:.82s}
-.fv-overlay-cta{animation-delay:1s}
-@media(prefers-reduced-motion:reduce){.fv-overlay-eyebrow,.fv-overlay-catch,.fv-overlay-spec,.fv-overlay-spec-note,.fv-overlay-cta{animation:none;opacity:1}}
+.fv-overlay-note{font-size:.75rem;color:#F7F3EA;opacity:.7;margin:16px 0 0;letter-spacing:.08em}
+@media(max-width:768px){.fv-overlay-script{width:clamp(230px,62vw,340px)}.fv-overlay-catch{font-size:clamp(1.625rem,6.6vw,2.125rem)}.fv-overlay-frame{padding:clamp(18px,4.5vw,28px) clamp(12px,4vw,24px)}.fv-overlay-frame::before,.fv-overlay-frame::after{width:18px;height:18px}.fv-overlay{padding-bottom:clamp(28px,7vw,44px)}}
+@keyframes fvZoomSettle{from{transform:scale(1.07)}to{transform:scale(1)}}
+@keyframes fvFade{from{opacity:0}to{opacity:.85}}
+@keyframes fvReveal{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fvRuleGrow{from{width:0;opacity:0}to{width:42px;opacity:.8}}
+.fv-overlay-label,.fv-overlay-eyebrow,.fv-overlay-catch,.fv-overlay-spec,.fv-overlay-spec-note,.fv-overlay-cta{opacity:0;animation:fvReveal 1.1s cubic-bezier(.16,1,.3,1) both}
+.fv-overlay-label{animation-delay:.3s}
+.fv-overlay-eyebrow{animation-delay:.5s}
+.fv-overlay-catch{animation-delay:.68s}
+.fv-overlay-rule{animation:fvRuleGrow 1s cubic-bezier(.16,1,.3,1) 1.05s both}
+.fv-overlay-spec{animation-delay:1.2s}
+.fv-overlay-spec-note{animation-delay:1.3s}
+.fv-overlay-cta{animation-delay:1.45s}
+@media(prefers-reduced-motion:reduce){.fv-video{animation:none;transform:none}.fv-overlay-frame::before,.fv-overlay-frame::after{animation:none;opacity:.85}.fv-overlay-label,.fv-overlay-eyebrow,.fv-overlay-catch,.fv-overlay-spec,.fv-overlay-spec-note,.fv-overlay-cta{animation:none;opacity:1;transform:none}.fv-overlay-rule{animation:none;width:42px;opacity:.8}}
 .fv-below{background:linear-gradient(rgba(255,255,255,.90),rgba(255,255,255,.92)),url(img/bg-texture-02.jpg) center/cover no-repeat;padding:clamp(32px,5vw,56px) 0 clamp(40px,6vw,64px);text-align:center}
 .action-panel{margin-top:clamp(32px,5vw,48px);padding:0;text-align:center;display:flex;flex-direction:column;align-items:center;gap:22px}
 .action-panel-tagline{font-family:var(--font-heading);font-size:clamp(1.375rem,3.2vw,1.875rem);font-weight:700;color:var(--text-heading);letter-spacing:.08em}
@@ -494,10 +507,14 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
     <video class="fv-video" id="fvVideo" poster="img/hero-fv-pc-poster.jpg" width="1920" height="1080" autoplay muted loop playsinline fetchpriority="high" preload="auto" aria-hidden="true"></video>
     <div class="fv-overlay-shade"></div>
     <div class="fv-overlay">
-      <p class="fv-overlay-eyebrow">美しが丘4丁目戸建販売</p>
-      <h1 class="fv-overlay-catch">ゆとりのある<br>暮らし。</h1>
-      <p class="fv-overlay-spec">たまプラーザ駅 徒歩15分　3LDK<br>39.5帖のLDKと33.88帖のルーフバルコニー</p>
-      <p class="fv-overlay-spec-note">※LDKの面積にはホール3帖を含みます。</p>
+      <div class="fv-overlay-frame">
+        <p class="fv-overlay-label"><span>Principal Home</span></p>
+        <p class="fv-overlay-eyebrow">美しが丘4丁目戸建販売</p>
+        <h1 class="fv-overlay-catch">ゆとりのある<br>暮らし。</h1>
+        <span class="fv-overlay-rule" aria-hidden="true"></span>
+        <p class="fv-overlay-spec">たまプラーザ駅 徒歩15分｜3LDK<br>39.5帖のLDKと33.88帖のルーフバルコニー</p>
+        <p class="fv-overlay-spec-note">※LDKの面積にはホール3帖を含みます。</p>
+      </div>
       <div class="fv-overlay-cta">
         <div class="cta-pair">
           <a href="#form" class="cta-btn cta-btn--large"><span class="cta-btn-main">この物件の内覧を予約する</span></a>
