@@ -370,15 +370,17 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator{position:absolu
 .fv-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .fv-overlay-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(20,13,8,.08) 0%,rgba(20,13,8,.12) 38%,rgba(20,13,8,.60) 80%,rgba(20,13,8,.78) 100%)}
 .fv-overlay{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;color:#F7F3EA;text-shadow:0 1px 6px rgba(0,0,0,.45);padding:0 20px clamp(32px,6vw,56px)}
-.fv-overlay-script{width:clamp(200px,30vw,340px);height:auto;display:block;margin:0 auto 6px;opacity:.95}
+.fv-overlay-script{width:clamp(280px,42vw,480px);height:auto;display:block;margin:0 auto 6px;opacity:.95}
 .fv-overlay-eyebrow{font-size:.8125rem;font-weight:700;letter-spacing:.22em;color:var(--accent-warm);margin:0 0 10px}
 .fv-overlay-catch{font-family:var(--font-heading);font-size:clamp(1.75rem,5.4vw,3.25rem);font-weight:700;line-height:1.35;margin:0 0 clamp(12px,2.4vw,18px)}
 .fv-overlay-spec{font-size:clamp(.9375rem,1.8vw,1.0625rem);font-weight:700;line-height:1.8;letter-spacing:.02em;margin:0}
 .fv-overlay-spec-note{font-size:.75rem;opacity:.75;margin:6px 0 0;letter-spacing:.02em}
 .fv-overlay-cta{width:100%;max-width:560px;margin-top:clamp(20px,3.5vw,32px)}
 .fv-overlay-cta .cta-pair{width:100%}
+.fv-overlay-cta .cta-btn--outline-light{border-color:#fff;color:#fff}
+.fv-overlay-cta .cta-btn--outline-light:hover{background:rgba(255,255,255,.14)}
 .fv-overlay-note{font-size:.8125rem;color:#F7F3EA;opacity:.85;margin:14px 0 0;letter-spacing:.03em}
-@media(max-width:768px){.fv-overlay-script{width:clamp(170px,46vw,240px)}.fv-overlay-catch{font-size:clamp(1.625rem,7vw,2.25rem)}.fv-overlay{padding-bottom:clamp(24px,7vw,40px)}}
+@media(max-width:768px){.fv-overlay-script{width:clamp(230px,62vw,340px)}.fv-overlay-catch{font-size:clamp(1.625rem,7vw,2.25rem)}.fv-overlay{padding-bottom:clamp(24px,7vw,40px)}}
 .fv-below{background:linear-gradient(rgba(255,255,255,.90),rgba(255,255,255,.92)),url(img/bg-texture-02.jpg) center/cover no-repeat;padding:clamp(32px,5vw,56px) 0 clamp(40px,6vw,64px);text-align:center}
 .action-panel{margin-top:clamp(32px,5vw,48px);padding:0;text-align:center;display:flex;flex-direction:column;align-items:center;gap:22px}
 .action-panel-tagline{font-family:var(--font-heading);font-size:clamp(1.375rem,3.2vw,1.875rem);font-weight:700;color:var(--text-heading);letter-spacing:.08em}
