@@ -381,6 +381,14 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator{position:absolu
 .fv-overlay-cta .cta-btn--outline-light:hover{background:rgba(255,255,255,.14)}
 .fv-overlay-note{font-size:.8125rem;color:#F7F3EA;opacity:.85;margin:14px 0 0;letter-spacing:.03em}
 @media(max-width:768px){.fv-overlay-script{width:clamp(230px,62vw,340px)}.fv-overlay-catch{font-size:clamp(1.625rem,7vw,2.25rem)}.fv-overlay{padding-bottom:clamp(24px,7vw,40px)}}
+@keyframes fvReveal{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+.fv-overlay-eyebrow,.fv-overlay-catch,.fv-overlay-spec,.fv-overlay-spec-note,.fv-overlay-cta{opacity:0;animation:fvReveal 1s cubic-bezier(.16,1,.3,1) both}
+.fv-overlay-eyebrow{animation-delay:.3s}
+.fv-overlay-catch{animation-delay:.48s}
+.fv-overlay-spec{animation-delay:.7s}
+.fv-overlay-spec-note{animation-delay:.82s}
+.fv-overlay-cta{animation-delay:1s}
+@media(prefers-reduced-motion:reduce){.fv-overlay-eyebrow,.fv-overlay-catch,.fv-overlay-spec,.fv-overlay-spec-note,.fv-overlay-cta{animation:none;opacity:1}}
 .fv-below{background:linear-gradient(rgba(255,255,255,.90),rgba(255,255,255,.92)),url(img/bg-texture-02.jpg) center/cover no-repeat;padding:clamp(32px,5vw,56px) 0 clamp(40px,6vw,64px);text-align:center}
 .action-panel{margin-top:clamp(32px,5vw,48px);padding:0;text-align:center;display:flex;flex-direction:column;align-items:center;gap:22px}
 .action-panel-tagline{font-family:var(--font-heading);font-size:clamp(1.375rem,3.2vw,1.875rem);font-weight:700;color:var(--text-heading);letter-spacing:.08em}
