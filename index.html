@@ -369,8 +369,9 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator{position:absolu
 .fv-video-wrap{position:relative;overflow:hidden;margin-top:64px;background:#000;height:calc(100vh - 64px);height:calc(100svh - 64px)}
 .fv-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.07);animation:fvZoomSettle 10s cubic-bezier(.16,1,.3,1) both;filter:saturate(.82) contrast(1.07) brightness(.93)}
 .fv-overlay-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(20,13,8,.24) 0%,rgba(20,13,8,.2) 22%,rgba(20,13,8,.4) 55%,rgba(20,13,8,.64) 80%,rgba(20,13,8,.82) 100%)}
-.fv-overlay{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;text-align:left;color:#F7F3EA;text-shadow:0 1px 8px rgba(0,0,0,.5);padding:clamp(28px,5.5vw,56px) clamp(20px,5vw,56px) clamp(64px,9vw,100px)}
+.fv-overlay{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;text-align:left;color:#F7F3EA;text-shadow:0 1px 8px rgba(0,0,0,.5);padding:clamp(28px,5.5vw,56px) clamp(20px,5vw,56px) clamp(92px,13vw,150px)}
 .fv-overlay-top{display:flex;flex-direction:column;align-items:flex-start}
+.fv-overlay-bottom{display:flex;flex-direction:column;align-items:flex-start;gap:clamp(18px,2.6vw,26px);width:100%}
 .fv-overlay-script{width:clamp(200px,30vw,360px);height:auto;display:block;margin:0 0 16px;opacity:.95}
 .fv-overlay-eyebrow{display:inline-flex;align-items:center;padding:8px 22px;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:999px;box-shadow:0 2px 14px rgba(0,0,0,.16);font-size:.75rem;font-weight:600;letter-spacing:.18em;color:#3A2C1A;margin:0 0 18px;text-shadow:none}
 .fv-overlay-meta{}
@@ -386,15 +387,15 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator{position:absolu
 .fv-overlay-meta{animation-delay:.7s}
 .fv-overlay-catch{animation-delay:.9s}
 @media(prefers-reduced-motion:reduce){.fv-video{animation:none;transform:none}.fv-overlay-script,.fv-overlay-eyebrow,.fv-overlay-meta,.fv-overlay-catch{animation:none;opacity:1;transform:none}}
-.fv-cta-row{position:relative;z-index:4;display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:clamp(-30px,-3.2vw,-24px) auto 0;padding:0 20px;max-width:760px}
+.fv-cta-row{position:relative;z-index:4;display:flex;justify-content:flex-start;flex-wrap:wrap;gap:12px;margin:0;max-width:760px}
 .fv-cta{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-heading);font-weight:300;font-size:clamp(.8125rem,1.6vw,.9375rem);letter-spacing:.16em;padding:16px 28px;white-space:nowrap;transition:background .3s ease,color .3s ease,border-color .3s ease}
 .fv-cta span{font-size:1em}
 .fv-cta--primary{background:#F8F7F3;color:#1A1714;border:1px solid #F8F7F3}
 .fv-cta--primary:hover{background:#fff}
 .fv-cta--outline{background:rgba(13,13,15,.4);color:#F8F7F3;border:1px solid rgba(248,247,243,.5);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
 .fv-cta--outline:hover{background:rgba(13,13,15,.55)}
-.fv-cta-note{position:relative;z-index:3;text-align:center;font-size:.75rem;color:var(--text-muted);letter-spacing:.05em;margin:16px 0 0}
-@media(max-width:600px){.fv-cta{font-size:.75rem;padding:14px 20px;letter-spacing:.1em;flex:1 1 auto;justify-content:center}.fv-cta-row{gap:10px}}
+.fv-cta-note{position:relative;z-index:3;text-align:left;font-size:.75rem;color:rgba(247,243,234,.75);letter-spacing:.05em;margin:0}
+@media(max-width:600px){.fv-cta{font-size:.75rem;padding:14px 20px;letter-spacing:.1em;flex:1 1 auto;justify-content:center}.fv-cta-row{gap:10px}.fv-overlay-bottom{gap:16px}}
 .fv-below{background:linear-gradient(rgba(255,255,255,.90),rgba(255,255,255,.92)),url(img/bg-texture-02.jpg) center/cover no-repeat;padding:clamp(32px,5vw,56px) 0 clamp(40px,6vw,64px);text-align:center}
 .action-panel{margin-top:clamp(32px,5vw,48px);padding:0;text-align:center;display:flex;flex-direction:column;align-items:center;gap:22px}
 .action-panel-tagline{font-family:var(--font-heading);font-size:clamp(1.375rem,3.2vw,1.875rem);font-weight:700;color:var(--text-heading);letter-spacing:.08em}
@@ -511,14 +512,16 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
           <p class="fv-overlay-spec-note">※LDKの面積にはホール3帖を含みます。</p>
         </div>
       </div>
-      <h1 class="fv-overlay-catch">ゆとりのある<br>くらし。</h1>
+      <div class="fv-overlay-bottom">
+        <h1 class="fv-overlay-catch">ゆとりのある<br class="sp-br">くらし。</h1>
+        <div class="fv-cta-row">
+          <a href="#form" class="fv-cta fv-cta--primary">この物件の内覧を予約する<span>→</span></a>
+          <a href="#form" class="fv-cta fv-cta--outline" data-mode="brochure">物件資料を請求する<span>→</span></a>
+        </div>
+        <p class="fv-cta-note">※内覧・ご相談・資料請求はすべて無料です</p>
+      </div>
     </div>
   </div>
-  <div class="fv-cta-row">
-    <a href="#form" class="fv-cta fv-cta--primary">この物件の内覧を予約する<span>→</span></a>
-    <a href="#form" class="fv-cta fv-cta--outline" data-mode="brochure">物件資料を請求する<span>→</span></a>
-  </div>
-  <p class="fv-cta-note">※内覧・ご相談・資料請求はすべて無料です</p>
   <script>(function(){var v=document.getElementById('fvVideo');var isSp=window.matchMedia('(max-width:768px)').matches;if(isSp)v.poster='img/hero-fv-sp-poster.jpg';var s=document.createElement('source');s.src=isSp?'video/hero-fv-sp.mp4':'video/hero-fv-pc.mp4';s.type='video/mp4';v.appendChild(s);v.load();var p=v.play();if(p&&p.catch)p.catch(function(){});})();</script>
   <div class="fv-below">
     <div class="container">
